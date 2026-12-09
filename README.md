@@ -85,6 +85,9 @@ Native code runs with your rights, so read the source before you allow it.
 adds the local SDK's path dependencies to the lock, so regenerate the canonical
 lock with `horizon-launcher native-lock . --update-lock` before committing.
 
+Releases are signed with minisign; see [SIGNING.md](SIGNING.md) for the public
+key and how to verify a download.
+
 ## Development
 
 The project is a flat native mod under `horizon-mod/`:
