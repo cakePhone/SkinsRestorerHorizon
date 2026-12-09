@@ -13,15 +13,15 @@ endorsed by the SkinsRestorer team.
 ## Requirements
 
 The mod uses two parts of the Horizon mod API from
-[horizon-rust/horizon#18586](https://github.com/horizon-rust/horizon/issues/18586)
-and [horizon-rust/horizon#18587](https://github.com/horizon-rust/horizon/pull/18587):
+[horizon-rust/horizon#18586](https://gitlab.com/horizon-rust/horizon/-/work_items/18586)
+and [horizon-rust/horizon#18587](https://gitlab.com/horizon-rust/horizon/-/merge_requests/18587):
 the `player_login_profile` hook and the `profiles` service. It needs a game build
 with both and their SDK; a build without them refuses the mod at load.
 
-The API change merged as `76be143` (Horizon #18587) and reached a signed build
-in Nightly `8f83e5c` (2026-11-21). The mod pins that Nightly's exact commit, so
-the launcher builds it against the signed SDK from
-`sdk-8f83e5c85ae3b9a117f742e8d91170c5c9080a06`.
+The API change merged as `76be143` (Horizon #18587) and is in Nightly
+`11cd443` (2026-12-06). The mod pins that Nightly's exact commit, so the
+launcher builds it against the signed SDK from
+`sdk-11cd4438f756aa5ed1fb90802dfde0cf7a9e38be`.
 
 ## Commands
 
@@ -87,6 +87,19 @@ lock with `horizon-launcher native-lock . --update-lock` before committing.
 
 Releases are signed with minisign; see [SIGNING.md](SIGNING.md) for the public
 key and how to verify a download.
+
+For a dedicated server, export an engine that already carries the mod:
+
+```sh
+cd horizon-mod
+horizon-launcher native-build . --server-output "<engine dir>" \
+  --version nightly-2026-12-06-11cd443 --trust-native-code
+```
+
+Point `engine.path` in the server's `server.toml` at
+`<engine dir>/horizon-engine`. The export holds the mod package and the
+prepared game files, so keep the folder together and build a new one when the
+Nightly or the mod changes.
 
 ## Development
 

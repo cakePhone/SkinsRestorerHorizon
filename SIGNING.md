@@ -7,19 +7,20 @@ in the release.
 The project's public key is:
 
 ```text
-RWQH/7QtOnKr5qdhJBhe/Xf0F86wwwJquzuHadiNTHAUqQrJUfF/9Lri
+RWRHsQhWQuIBjLbOrvIQU5q/h0C4Hr/l/iqILCorlZEut4IZZqyoP41g
 ```
 
 Verify a download with:
 
 ```sh
-minisign -V -P RWQH/7QtOnKr5qdhJBhe/Xf0F86wwwJquzuHadiNTHAUqQrJUfF/9Lri \
-  -m skinsrestorer-1.0.1.hmod \
-  -x skinsrestorer-1.0.1.hmod.minisig
+minisign -V -P RWRHsQhWQuIBjLbOrvIQU5q/h0C4Hr/l/iqILCorlZEut4IZZqyoP41g \
+  -m skinsrestorer-1.0.2.hmod \
+  -x skinsrestorer-1.0.2.hmod.minisig
 ```
 
-The secret key is not in this repository. The registry entry pins the same
-public key, so a later version signed with another key is refused.
+The secret key is kept outside this repository, readable only by its owner.
+The registry entry pins the same public key, so a later version signed with
+another key is refused.
 
 To sign a new package (the secret key stays off this repository):
 
