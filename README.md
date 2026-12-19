@@ -19,9 +19,9 @@ the `player_login_profile` hook and the `profiles` service. It needs a game buil
 with both and their SDK; a build without them refuses the mod at load.
 
 The API change merged as `76be143` (Horizon #18587) and is in Nightly
-`11cd443` (2026-12-06). The mod pins that Nightly's exact commit, so the
+`7ec3f5b` (2026-12-13). The mod pins that Nightly's exact commit, so the
 launcher builds it against the signed SDK from
-`sdk-11cd4438f756aa5ed1fb90802dfde0cf7a9e38be`.
+`sdk-7ec3f5b46c2cd06bff377e8080bffef3e7edff19`.
 
 ## Commands
 
@@ -93,7 +93,7 @@ For a dedicated server, export an engine that already carries the mod:
 ```sh
 cd horizon-mod
 horizon-launcher native-build . --server-output "<engine dir>" \
-  --version nightly-2026-12-06-11cd443 --trust-native-code
+  --version nightly-2026-12-13-7ec3f5b --trust-native-code
 ```
 
 Point `engine.path` in the server's `server.toml` at
