@@ -14,8 +14,8 @@ Verify a download with:
 
 ```sh
 minisign -V -P RWRHsQhWQuIBjLbOrvIQU5q/h0C4Hr/l/iqILCorlZEut4IZZqyoP41g \
-  -m skinsrestorer-1.0.3.hmod \
-  -x skinsrestorer-1.0.3.hmod.minisig
+  -m skinsrestorer-1.1.0.hmod \
+  -x skinsrestorer-1.1.0.hmod.minisig
 ```
 
 The secret key is kept outside this repository, readable only by its owner.

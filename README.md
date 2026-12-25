@@ -5,8 +5,9 @@ skin replaces the player's signed `textures` property at login, before the
 server sends the profile, so the player's own client and everyone in the
 player list see it.
 
-This is a **server-side native mod** for the Horizon mod API. It is a Horizon
-implementation of the SkinsRestorer idea, based on the SkinsRestorer project,
+This is a **server-side native mod** for the Horizon mod API, targeting
+Minecraft Java Edition 26.4.1. It is a Horizon implementation of the
+SkinsRestorer idea, based on the SkinsRestorer project,
 and is licensed under GPL-3.0 like the original. It is not affiliated with or
 endorsed by the SkinsRestorer team.
 
@@ -18,10 +19,10 @@ and [horizon-rust/horizon#18587](https://gitlab.com/horizon-rust/horizon/-/merge
 the `player_login_profile` hook and the `profiles` service. It needs a game build
 with both and their SDK; a build without them refuses the mod at load.
 
-The API change merged as `76be143` (Horizon #18587) and is in Nightly
-`7ec3f5b` (2026-12-13). The mod pins that Nightly's exact commit, so the
-launcher builds it against the signed SDK from
-`sdk-7ec3f5b46c2cd06bff377e8080bffef3e7edff19`.
+The API change merged as `76be143` (Horizon #18587) and is in the latest
+signed 26.4.1 Nightly `0342a42` (2026-12-25). The mod pins that Nightly's exact
+commit, so the launcher builds it against the signed SDK from
+`sdk-0342a42bd8279d6d5ba4b06ef6f3271b797f5667`.
 
 ## Commands
 
@@ -93,7 +94,7 @@ For a dedicated server, export an engine that already carries the mod:
 ```sh
 cd horizon-mod
 horizon-launcher native-build . --server-output "<engine dir>" \
-  --version nightly-2026-12-13-7ec3f5b --trust-native-code
+  --version nightly-2026-12-25-0342a42 --trust-native-code
 ```
 
 Point `engine.path` in the server's `server.toml` at
